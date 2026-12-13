@@ -32,7 +32,7 @@ export function NewProjectPage() {
 
         try {
             const token = localStorage.getItem("token");
-            const response = await fetch("https://taskmanager-production-1540.up.railway.app/projects/", {
+            const response = await fetch("https://https://taskmanager-backend2.onrender.com/projects/", {
                 method: "POST",
                 headers: {
                     "Content-type": "application/json",

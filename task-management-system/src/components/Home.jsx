@@ -28,7 +28,7 @@ export function Home() {
                 const token = localStorage.getItem("token");
                 // Fetch projects
                 const projectResponse =
-                    await fetch("https://taskmanager-production-1540.up.railway.app/projects/", {
+                    await fetch("https://https://taskmanager-backend2.onrender.com/projects/", {
                         headers: {"Authorization": "Bearer " + token}
                     });
                 console.log("PROJECT STATUS:", projectResponse.status);
@@ -42,7 +42,7 @@ export function Home() {
 
                 // Fetch dashboard statistics
                 const statsResponse =
-                    await fetch("https://taskmanager-production-1540.up.railway.app/dashboard/stats", {
+                    await fetch("https://https://taskmanager-backend2.onrender.com/dashboard/stats", {
                         headers: {"Authorization": "Bearer " + token}
                     });
                 console.log("STATS STATUS:", statsResponse.status);
@@ -55,7 +55,7 @@ export function Home() {
 
                 // Fetch upcoming tasks
                 const upcomingResponse =
-                    await fetch("https://taskmanager-production-1540.up.railway.app/dashboard/upcoming", {
+                    await fetch("https://https://taskmanager-backend2.onrender.com/dashboard/upcoming", {
                         headers: {"Authorization": "Bearer " + token}
                     });
                 console.log("UPCOMING STATUS:", upcomingResponse.status);

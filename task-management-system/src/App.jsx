@@ -17,7 +17,7 @@ function App() {
   // useEffect(() => {
   //   const fetchProjects = async () => {
   //     try {
-  //       const response = await fetch("https://taskmanager-production-1540.up.railway.app/projects/");
+  //       const response = await fetch("https://https://taskmanager-backend2.onrender.com/projects/");
 
   //       if (!response.ok) throw new Error("failed to fetch projects");
 

@@ -52,7 +52,7 @@ export function ProjectDetailsPage() {
         const token = localStorage.getItem("token");
         // Fetch project
         const projectResponse = await fetch(
-            `https://taskmanager-production-1540.up.railway.app/projects/${id}`, {
+            `https://https://taskmanager-backend2.onrender.com/projects/${id}`, {
             headers: { "Authorization": "Bearer " + token }
         }
         );
@@ -80,7 +80,7 @@ export function ProjectDetailsPage() {
 
         // Fetch tasks
         const taskResponse = await fetch(
-            `https://taskmanager-production-1540.up.railway.app/projects/${id}/tasks?${params.toString()}`, {
+            `https://https://taskmanager-backend2.onrender.com/projects/${id}/tasks?${params.toString()}`, {
             headers: { "Authorization": "Bearer " + token }
         }
         );
@@ -208,7 +208,7 @@ export function ProjectDetailsPage() {
         try {
             const token = localStorage.getItem("token");
             const response = await fetch(
-                `https://taskmanager-production-1540.up.railway.app/projects/${id}/tasks`,
+                `https://https://taskmanager-backend2.onrender.com/projects/${id}/tasks`,
                 {
                     method: "POST",
 
@@ -295,7 +295,7 @@ export function ProjectDetailsPage() {
             console.log("Token exists:", !!token);
             console.log("Token length:", token ? token.length : 0);
             const response = await fetch(
-                "https://taskmanager-production-1540.up.railway.app/ai/generate-tasks",
+                "https://https://taskmanager-backend2.onrender.com/ai/generate-tasks",
                 {
                     method: "POST",
                     headers: {
@@ -377,7 +377,7 @@ export function ProjectDetailsPage() {
 
                 try {
                     const response = await fetch(
-                        `https://taskmanager-production-1540.up.railway.app/ai/projects/${id}/save-task`,
+                        `https://https://taskmanager-backend2.onrender.com/ai/projects/${id}/save-task`,
                         {
                             method: "POST",
                             headers: {
@@ -463,7 +463,7 @@ export function ProjectDetailsPage() {
         try {
             const token = localStorage.getItem("token");
             const response = await fetch(
-                `https://taskmanager-production-1540.up.railway.app/tasks/${taskId}`,
+                `https://https://taskmanager-backend2.onrender.com/tasks/${taskId}`,
                 {
                     headers: { "Authorization": "Bearer " + token },
                     method: "DELETE"
@@ -533,7 +533,7 @@ export function ProjectDetailsPage() {
         try {
             const token = localStorage.getItem("token");
             const response = await fetch(
-                `https://taskmanager-production-1540.up.railway.app/tasks/${taskId}`,
+                `https://https://taskmanager-backend2.onrender.com/tasks/${taskId}`,
                 {
                     method: "PUT",
 
