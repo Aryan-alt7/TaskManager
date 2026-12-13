@@ -8,7 +8,7 @@ export function Navbar() {
     useEffect(() => {
         const token = localStorage.getItem("token");
         const fetchUsername = async () => {
-            const response = await fetch("https://https://taskmanager-backend2.onrender.com/dashboard/username", {
+            const response = await fetch("https://taskmanager-backend2.onrender.com/dashboard/username", {
                 headers: { "Authorization": "Bearer " + token }
             })
 

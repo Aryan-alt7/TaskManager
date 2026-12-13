@@ -12,7 +12,7 @@ export function Login() {
     async function handleLogin(e) {
         e.preventDefault();
 
-        const response = await fetch("https://https://taskmanager-backend2.onrender.com/login", {
+        const response = await fetch("https://taskmanager-backend2.onrender.com/login", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({

@@ -29,7 +29,7 @@ export function ProjectEditPage() {
             try {
                 const token = localStorage.getItem("token");
                 const response = await fetch(
-                    `https://https://taskmanager-backend2.onrender.com/projects/${id}`, {
+                    `https://taskmanager-backend2.onrender.com/projects/${id}`, {
                         headers: {"Authorization": "Bearer " + token}
                     }
                 );
@@ -115,7 +115,7 @@ export function ProjectEditPage() {
         try {
             const token = localStorage.getItem("token");
             const response = await fetch(
-                `https://https://taskmanager-backend2.onrender.com/projects/${id}`,
+                `https://taskmanager-backend2.onrender.com/projects/${id}`,
                 {
                     method: "PUT",
 

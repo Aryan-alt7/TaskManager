@@ -14,7 +14,7 @@ export function Register() {
 
         e.preventDefault();
 
-        const response = await fetch("https://https://taskmanager-backend2.onrender.com/register", {
+        const response = await fetch("https://taskmanager-backend2.onrender.com/register", {
             method: "POST",
 
             headers: {

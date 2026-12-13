@@ -20,7 +20,7 @@ export function EditTaskPage() {
         const token = localStorage.getItem("token");
         const fetchTask = async () => {
             try {
-                const response = await fetch(`https://https://taskmanager-backend2.onrender.com/tasks/${taskId}`, {
+                const response = await fetch(`https://taskmanager-backend2.onrender.com/tasks/${taskId}`, {
                     headers: { "Authorization": "Bearer " + token }
                 });
                 if (!response.ok) {
@@ -64,7 +64,7 @@ export function EditTaskPage() {
 
         try {
             const token = localStorage.getItem("token");
-            const response = await fetch(`https://https://taskmanager-backend2.onrender.com/tasks/${taskId}`, {
+            const response = await fetch(`https://taskmanager-backend2.onrender.com/tasks/${taskId}`, {
                 method: "PUT",
                 headers: { "Content-Type": "application/json", 
                             "Authorization": "Bearer " + token
